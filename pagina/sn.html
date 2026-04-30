@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Numericos</title>
+    <link rel="stylesheet" href="../css/estil1.css">
+</head>
+<body>
+    <div class="padre">
+        <header>
+            <table>
+                <tr>
+                    <td><div class="logo">logo</div></td>
+                    <td><div class="titulo">SISTEMAS NUMERICOS</div></td>
+                </tr>
+            </table>
+        </header>
+        <nav>
+            <table>
+                <tr>
+                    <td><div class="caja"><a href="../index.html">home</a></div></td>
+                    <td><div class="caja"><a href="definiciones.html">definiciones</a></div></td>
+                    <td><div class="caja"><a href="personajes.html">personajes</a></div></td>
+                    <td><div class="caja"><a href="generaciones.html">generaciones</a></div></td>
+                    <td><div class="caja"><a href="so.html">sistema operativo</a></div></td>
+                    <td><div class="caja"><a href="alg.html">algoritmos</a></div></td>
+                    <td><div class="caja"><a href="sn.html">sistemas numericos</a></div></td>
+                </tr>
+            </table>
+        </nav>
+        <section>
+            <!-- Inicio del contenido de la sección: Sistemas Numéricos (Base 2) -->
+         <h2>Sistemas Numéricos y el Mundo Binario (Base 2)</h2>
+         <p>Los sistemas numéricos son conjuntos de símbolos y reglas que nos permiten representar cantidades. A lo largo de la historia, la humanidad ha desarrollado diversos sistemas, pero en el mundo digital y de las computadoras, uno en particular es el rey: el sistema binario.</p>
+         <h3>1. ¿Qué es un Sistema Numérico?</h3>
+         <p>Un sistema numérico se define por su <strong>base</strong>, que es la cantidad de dígitos únicos que utiliza para representar números. Por ejemplo:</p>
+         <ul>
+             <li><strong>Sistema Decimal (Base 10):</strong> Es el sistema que usamos a diario. Tiene 10 dígitos (0, 1, 2, 3, 4, 5, 6, 7, 8, 9).</li>
+             <li><strong>Sistema Binario (Base 2):</strong> Utiliza solo 2 dígitos (0 y 1). Es el lenguaje fundamental de las computadoras.</li>
+             <li><strong>Sistema Octal (Base 8):</strong> Usa 8 dígitos (0, 1, 2, 3, 4, 5, 6, 7).</li>
+             <li><strong>Sistema Hexadecimal (Base 16):</strong> Emplea 16 "dígitos" (0-9 y A, B, C, D, E, F). Muy común en programación y colores web.</li>
+         </ul>
+         <p>La posición de un dígito en un número determina su valor, multiplicando el dígito por la base elevada a la potencia de su posición.</p>
+         <h3>2. El Sistema Binario (Base 2): El Lenguaje de las Computadoras</h3>
+         <p>El sistema binario es la piedra angular de toda la tecnología digital. Las computadoras funcionan con componentes electrónicos que solo pueden estar en dos estados: encendido (representado por un 1) o apagado (representado por un 0). A cada uno de estos estados se le denomina <strong>bit</strong> (Binary Digit).</p>
+         <h4>2.1. ¿Por qué Binario?</h4>
+         <ul>
+             <li><strong>Facilidad Electrónica:</strong> Es mucho más sencillo construir circuitos electrónicos que distingan entre dos estados (presencia o ausencia de voltaje) que entre diez (como en el sistema decimal).</li>
+             <li><strong>Fiabilidad:</strong> Reduce errores, ya que solo hay dos opciones claras, minimizando la ambigüedad.</li>
+             <li><strong>Lógica Booleana:</strong> Se alinea perfectamente con la lógica de "verdadero" (1) y "falso" (0), fundamental para las operaciones de una computadora.</li>
+         </ul>
+         <h4>2.2. Conversión de Binario a Decimal</h4>
+         <p>Para entender cómo un número binario representa un valor decimal, se multiplica cada dígito binario por 2 elevado a la potencia de su posición (empezando desde 0 de derecha a izquierda) y se suman los resultados.</p>
+         <p><strong>Ejemplo: Convertir el número binario <code>1011</code> a decimal.</strong></p>
+         <pre><code>
+     1   0   1   1  (número binario)
+     ↓   ↓   ↓   ↓
+     2³  2²  2¹  2⁰ (potencias de 2)
+     = (1 * 2³) + (0 * 2²) + (1 * 2¹) + (1 * 2⁰)
+     = (1 * 8)  + (0 * 4)  + (1 * 2)  + (1 * 1)
+     =   8      +   0      +   2      +   1
+     = 11 (en base 10)
+         </code></pre>
+         <p>Así, el número binario <code>1011</code> es equivalente a <code>11</code> en el sistema decimal.</p>
+         <h4>2.3. Conversión de Decimal a Binario</h4>
+         <p>El método más común es la división sucesiva por 2. Se divide el número decimal por 2, se anota el residuo, y luego se divide el cociente por 2, y así sucesivamente hasta que el cociente sea 0. El número binario se forma leyendo los residuos de abajo hacia arriba.</p>
+         <p><strong>Ejemplo: Convertir el número decimal <code>13</code> a binario.</strong></p>
+         <pre><code>
+     13 ÷ 2 = 6  Resto 1  (Este es el bit menos significativo)
+      6 ÷ 2 = 3  Resto 0
+      3 ÷ 2 = 1  Resto 1
+      1 ÷ 2 = 0  Resto 1  (Este es el bit más significativo)
+     Leyendo los residuos de abajo hacia arriba: 1101
+         </code></pre>
+         <p>Así, el número decimal <code>13</code> es equivalente a <code>1101</code> en el sistema binario.</p>
+         <h3>3. Operaciones Básicas en Binario</h3>
+         <p>Las computadoras realizan todas sus operaciones, desde una suma simple hasta el procesamiento de gráficos complejos, utilizando la lógica binaria.</p>
+         <h4>3.1. Suma Binaria</h4>
+         <p>Las reglas son simples, similares a la suma decimal, pero con solo dos dígitos:</p>
+         <ul>
+             <li>0 + 0 = 0</li>
+             <li>0 + 1 = 1</li>
+             <li>1 + 0 = 1</li>
+             <li>1 + 1 = 0 y acarreo 1 (llevamos uno al siguiente bit)</li>
+         </ul>
+         <p><strong>Ejemplo: Sumar <code>101</code> (5) + <code>011</code> (3)</strong></p>
+         <pre><code>
+       ¹ ← Acarreo
+       1 0 1  (5 en decimal)
+     + 0 1 1  (3 en decimal)
+     -------
+     1 0 0 0  (8 en decimal)
+         </code></pre>
+         <h3>4. Unidades de Información en Binario</h3>
+         <p>Más allá del bit, las agrupaciones de bits forman unidades de información más grandes:</p>
+         <ul>
+             <li><strong>Nibble:</strong> 4 bits</li>
+             <li><strong>Byte:</strong> 8 bits (la unidad básica para almacenar un carácter, como una letra o un número)</li>
+             <li><strong>Kilobyte (KB):</strong> 1024 bytes</li>
+             <li><strong>Megabyte (MB):</strong> 1024 Kilobytes</li>
+             <li><strong>Gigabyte (GB):</strong> 1024 Megabytes</li>
+             <li><strong>Terabyte (TB):</strong> 1024 Gigabytes</li>
+         </ul>
+         <p>El entendimiento del sistema binario es fundamental para comprender cómo las computadoras procesan, almacenan y transmiten toda la información digital que nos rodea.</p>
+        </section>
+        <footer>
+            <h5>Realizadfo por: Katherin - UMSA,2026</h5>
+        </footer>
+    </div>
+</body>
+</html>
